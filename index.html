@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SugarHAWK — Local-First Glucose, Meal &amp; Beverage Log</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #ffffff; --fg: #111827; --muted: #4b5563; --card: #f3f4f6; --accent: #0ea5e9; --border: #e5e7eb; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0b0f17; --fg: #f3f4f6; --muted: #9ca3af; --card: #151c28; --accent: #38bdf8; --border: #243044; }
+    }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
+    nav { display: flex; gap: 18px; margin-bottom: 32px; font-size: 0.95rem; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    h1 { font-size: 2.2rem; margin: 0 0 12px; }
+    .lead { font-size: 1.1rem; color: var(--muted); margin-bottom: 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
+    .card h2 { font-size: 1.05rem; margin: 0 0 6px; }
+    .card p { margin: 0; font-size: 0.94rem; color: var(--muted); }
+    .cta { display: inline-block; margin-right: 12px; margin-top: 12px; padding: 10px 16px; border-radius: 10px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; }
+    .cta.secondary { background: var(--card); color: var(--fg); border: 1px solid var(--border); }
+    footer { margin-top: 40px; font-size: 0.85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="index.html">SugarHAWK</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <h1>SugarHAWK</h1>
+    <p class="lead">A free, local-first iPhone and Apple Watch utility for viewing your glucose timeline alongside meals, beverages, workouts, and daily nutrition.</p>
+    <a class="cta" href="support.html">Support &amp; FAQ</a>
+    <a class="cta secondary" href="privacy.html">Privacy Policy</a>
+    <div class="grid">
+      <div class="card">
+        <h2>Interactive Glucose Overview</h2>
+        <p>Scrub readings across Today, 7, 14, and 30 days with Home Screen widgets, Live Activities, and Apple Watch complications.</p>
+      </div>
+      <div class="card">
+        <h2>Offline Food &amp; Beverage Catalog</h2>
+        <p>Search 498,867 foods and drinks offline—including Starbucks, major coffee shops, boba, soft drinks, and USDA records—or log via voice, barcode, or manual entry.</p>
+      </div>
+      <div class="card">
+        <h2>Private &amp; Local-First</h2>
+        <p>Your health data stays on your device with portable local backups, zero ads, and zero tracking. Includes built-in Demo Mode.</p>
+      </div>
+    </div>
+    <footer>SugarHAWK is for personal informational and wellness tracking only. It is not a medical device and must not be used for medical diagnosis, insulin dosing, or treatment decisions.</footer>
+  </main>
+</body>
+</html>

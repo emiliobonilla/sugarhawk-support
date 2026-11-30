@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SugarHAWK Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #ffffff; --fg: #111827; --muted: #4b5563; --card: #f3f4f6; --accent: #0ea5e9; --border: #e5e7eb; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0b0f17; --fg: #f3f4f6; --muted: #9ca3af; --card: #151c28; --accent: #38bdf8; --border: #243044; }
+    }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 20px 72px; }
+    nav { display: flex; gap: 18px; margin-bottom: 28px; font-size: 0.95rem; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    h2 { font-size: 1.25rem; margin: 32px 0 10px; }
+    p, li { color: var(--fg); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 24px; }
+    .notice { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin: 20px 0; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="index.html">SugarHAWK</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: November 29, 2026 &middot; SugarHAWK for iOS and watchOS</p>
+
+    <div class="notice">
+      <strong>Local-first by design:</strong> SugarHAWK stores your glucose history, meals, beverages, nutrition entries, photos, and journal cards directly on your device. We do not operate a user tracking backend, sell personal information, run third-party advertising SDKs, or collect analytics.
+    </div>
+
+    <h2>1. Information Stored on Your Device</h2>
+    <p>Depending on the features you choose to enable, SugarHAWK stores the following locally in your device's encrypted app storage and Keychain:</p>
+    <ul>
+      <li><strong>Glucose, activity, and body records:</strong> Imported only when you grant Apple Health permission, import a local CSV/LibreView file, or connect your own LibreLinkUp or Dexcom Share account.</li>
+      <li><strong>Meals, beverages, and nutrition logs:</strong> Food and beverage selections, quantities, nutrition totals, notes, and meal photos you enter or scan. Food and beverage catalog searches run completely offline using the bundled catalog on your device.</li>
+      <li><strong>Journal &amp; share cards:</strong> Photos, videos, styles, and overlays you create stay on your device unless you explicitly share or export them using the iOS Share Sheet or Messages extension.</li>
+      <li><strong>Watch &amp; Widget caches:</strong> Minimal latest-reading snapshots shared locally via Apple's protected App Group container so your Home Screen widgets, Live Activities, and Apple Watch app stay up to date.</li>
+    </ul>
+
+    <h2>2. Apple Health (HealthKit) Data</h2>
+    <p>SugarHAWK integrates with Apple Health only with your explicit, granular permission:</p>
+    <ul>
+      <li>HealthKit data is used solely to display your personal glucose, workout, body, and nutrition history inside SugarHAWK and, only when you explicitly request it, to save approved meal nutrition to Apple Health.</li>
+      <li>SugarHAWK <strong>never</strong> uses HealthKit data for advertising, marketing, or data mining, and <strong>never</strong> sells or discloses HealthKit data to third parties.</li>
+      <li>You can revoke Apple Health permissions at any time in <em>Settings &rarr; Health &rarr; Data Access &amp; Devices &rarr; SugarHAWK</em>.</li>
+    </ul>
+
+    <h2>3. Optional Third-Party Connections</h2>
+    <p>If you choose to connect your own LibreLinkUp or Dexcom Share account, your credentials are stored locally in Apple Keychain and sent directly from your device to your selected provider's servers solely to fetch your readings. SugarHAWK does not receive, proxy, or store your provider credentials on any developer server. Disconnecting a source immediately removes its saved credentials from Keychain.</p>
+
+    <h2>4. Camera, Photo Library, Microphone, and Speech Recognition</h2>
+    <ul>
+      <li><strong>Camera &amp; Photos:</strong> Used only when you scan a barcode/nutrition label, take or pick a meal photo, or create a journal card.</li>
+      <li><strong>Microphone &amp; Speech:</strong> Used only when you tap <em>Speak</em> to dictate a meal or beverage. Audio is processed locally on-device using Apple's Speech and on-device Foundation Models frameworks and is not uploaded to a developer server.</li>
+    </ul>
+
+    <h2>5. Backups, Exports, and Deletion</h2>
+    <p>You control your data at all times. You may export portable local backups or journal archives to Files, delete individual meals or sources, or erase all local SugarHAWK data in Settings. Uninstalling the app removes local app storage from your device (without altering records already stored in Apple Health).</p>
+
+    <h2>6. Informational &amp; Non-Medical Notice</h2>
+    <p>SugarHAWK is a personal wellness and logging utility provided for informational purposes only. It is <strong>not a medical device</strong> and is not intended for medical diagnosis, clinical alarms, insulin dosing, or treatment decisions. Always verify glucose readings with your CGM receiver or blood glucose meter and consult a qualified healthcare professional for medical advice.</p>
+
+    <h2>7. Contact</h2>
+    <p>Questions about this Privacy Policy? Visit our <a href="support.html">Support page</a> or open an issue / contact us via the support channels listed there. Please never send personal health records, credentials, or exported backup files in support messages.</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SugarHAWK Support</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #ffffff; --fg: #111827; --muted: #4b5563; --card: #f3f4f6; --accent: #0ea5e9; --border: #e5e7eb; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0b0f17; --fg: #f3f4f6; --muted: #9ca3af; --card: #151c28; --accent: #38bdf8; --border: #243044; }
+    }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 20px 72px; }
+    nav { display: flex; gap: 18px; margin-bottom: 28px; font-size: 0.95rem; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    h2 { font-size: 1.25rem; margin: 32px 0 10px; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 24px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin: 20px 0; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="index.html">SugarHAWK</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <h1>SugarHAWK Support</h1>
+    <p class="meta">Local-first glucose overview, meal &amp; beverage logging, and Apple Watch companion</p>
+
+    <div class="card">
+      <strong>Try without an account:</strong> Open <em>Settings &rarr; About &rarr; Use demo data</em> to explore Overview charts, meal &amp; beverage logging, History, and Journal using built-in synthetic sample records.
+    </div>
+
+    <h2>Connections &amp; Imports</h2>
+    <p>SugarHAWK supports permission-mediated Apple Health sync, local CSV and LibreView file imports, and optional direct connections using your own LibreLinkUp or Dexcom Share account. All readings preserve their original source identity, units, timestamps, and gaps.</p>
+
+    <h2>Meals, Beverages &amp; Offline Catalog</h2>
+    <p>Food and beverage search works completely offline with 498,867 bundled items covering USDA reference foods, USDA Branded foods and liquid beverages (soft drinks, energy &amp; sports drinks, teas, juices, sparkling waters, RTD coffees), Starbucks, major coffee shops, boba and specialty tea chains, and restaurant menu references. You can log meals or standalone beverages via search, barcode/label scan, on-device voice dictation, or manual entry with quick beverage size presets.</p>
+
+    <h2>Backups &amp; Local Data</h2>
+    <p>Export or restore portable local backups via <em>Settings &rarr; Backup &amp; restore</em>. Uninstalling the app removes local records from the device without modifying data stored in Apple Health.</p>
+
+    <h2>Reporting a Problem</h2>
+    <p>When reporting an issue, please include:</p>
+    <ul>
+      <li>App version &amp; build number (from <em>Settings &rarr; About</em>)</li>
+      <li>Device model and iOS / watchOS version</li>
+      <li>Steps to reproduce (using Demo Mode when possible)</li>
+    </ul>
+    <p><strong>Privacy reminder:</strong> Never send passwords, account tokens, personal glucose values, or exported health backup files in support messages.</p>
+    <p>Contact &amp; issue tracker: <a href="https://github.com/emiliobonilla/sugarhawk-support/issues">github.com/emiliobonilla/sugarhawk-support/issues</a></p>
+
+    <h2>Important Notice</h2>
+    <p>SugarHAWK is for personal informational and wellness tracking only. It is not a medical device and must not be used for medical diagnosis, alarms, insulin dosing, or treatment decisions. See our <a href="privacy.html">Privacy Policy</a> for full details.</p>
+  </main>
+</body>
+</html>
